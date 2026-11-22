@@ -28,15 +28,6 @@ setMachine() {
 
     case "${id,,}" in
 
-      "winnt4" )
-        writeState "vga" "cirrus" || return 1 ;;
-
-      *) writeState "vga" "std" || return 1 ;;
-
-    esac
-
-    case "${id,,}" in
-
       "win9"* | "winnt4" )
 
         writeState "hv" "N" || return 1
@@ -72,6 +63,21 @@ setMachine() {
 
     esac
   fi
+
+  case "${id,,}" in
+
+    "winnt4" )
+      writeState "vga" "cirrus" || return 1 ;;
+
+    "win9"* | "win2k"* )
+      writeState "vga" "vmware" || return 1 ;;
+
+    "winxp"* | "win2003"* | "win2008"* | "win2012"* | \
+    "winvista"* | "win7"* | "win8"* | "reactos" )
+
+      writeState "vga" "std" || return 1 ;;
+
+  esac
 
   restoreMachine || return 1
   restoreBootMode || return 1
