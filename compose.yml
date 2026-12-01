@@ -3,7 +3,7 @@ services:
     image: dockurr/windows
     container_name: windows
     environment:
-      VERSION: "https://software.download.prss.microsoft.com/dbazure/Windows11_InsiderPreview_Client_x64_en-us_29712_1000.iso?t=d2f59767-45aa-4130-a645-7bfa4fb29556&P1=1795938654&P2=602&P3=2&P4=juoK8Sm4bZKnH2neDi8rUZnp1yFGFkMGFZBVMInOf3eRwIxsYq8hOF1xCZL1TCaUmoGXlQPRMYBD4Z0L4JLzdjlLEffol9rE7BGVcKUECe0kNgxb4TxNOY8nfFpqDmpEqfXB%2bm8YQIQVnMmJY7%2fGjdmy6i0JCL7KbQAQegy4m6v3%2f3xuA3MPBYzcm4KwL84O3luZXFvVtQfZoMbzDhigBrw7JdDNr3p5b%2fHkSbir8G2%2bjCODlM7lhbEbDZKXylki9v5lhpQt49RIUHGPg8ayCkFX08C%2b%2fGPd%2bhUPdVDgb46lZjomVpXBh81Iuy4LCXsnbnCqdIOFjBIudKMWNRIhFg%3d%3d"
+      VERSION: "11l"
       RAM_SIZE: "8G"
       CPU_CORES: "2"
     devices:
