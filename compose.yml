@@ -3,9 +3,11 @@ services:
     image: dockurr/windows
     container_name: windows
     environment:
+      BALLOONING: "Y"
       VERSION: "11l"
       RAM_SIZE: "8G"
       CPU_CORES: "2"
+      DISK_SIZE: "67G"
     devices:
       - /dev/kvm
       - /dev/net/tun
@@ -18,5 +20,6 @@ services:
     volumes:
       - ./windows:/storage
       - ./winc:/data  
+      - ./dcp:/shared
     restart: always
     stop_grace_period: 2m
