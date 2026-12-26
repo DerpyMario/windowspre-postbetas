@@ -4,7 +4,7 @@ services:
     container_name: windows
     environment:
       BALLOONING: "Y"
-      VERSION: "tiny10"
+      VERSION: "https://cloudflare.equipable.org/Classic%207%20(1.0,%20Release%20Preview%202.5).iso"
       RAM_SIZE: "8G"
       CPU_CORES: "2"
       DISK_SIZE: "67G"
